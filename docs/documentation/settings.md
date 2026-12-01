@@ -48,6 +48,8 @@ On devices running Android 9 and below, Pure Black will only apply to the applic
 
 **Show empty aisles**: By default, an aisle will be hidden if it currently doesn't have any visible products. Toggle this to *On* to always display all aisles.
 
+**Use product recommendations**: When enabled, a *Recommended products* area is shown below the list while creating or editing a shopping event. Select a suggested product to add it to that event. If no candidates are available, the area shows an empty message; recommendations depend on the models available in the installed app version.
+
 **Tracking mode**: Determines how products will be tracked in lists. Available options are:
 
 * *Checkbox*: Show a checkbox on each product to toggle the needed state. Checkbox is the default option.
@@ -66,9 +68,9 @@ On devices running Android 9 and below, Pure Black will only apply to the applic
 
 **Backup folder**: Select the folder where database backups will be saved. This will also be auto-set after executing a backup or restore action.
 
-**Backup database**: Back up a copy of the application database to a selected folder. The initial folder will be the *Backup folder* defined above. 
+**Backup database**: Back up a copy of the application database to a selected folder. The initial folder will be the *Backup folder* defined above.
 
-**Restore database**: Restore a previous database backup from a selected folder. The initial folder will be the *Backup folder* defined above. 
+**Restore database**: Restore a previous database backup from a selected folder. The initial folder will be the *Backup folder* defined above.
 
-{: .warning }  
-When restoring a database, the existing database and all its data will be removed and replaced with the restored database. 
+{: .warning }
+When restoring a database, the existing database and all its data will be removed and replaced with the restored database.
